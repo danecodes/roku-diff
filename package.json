@@ -1,0 +1,52 @@
+{
+  "name": "@danecodes/roku-diff",
+  "version": "0.1.0",
+  "description": "UI tree diff tool for Roku SceneGraph — structural comparison of UiNode trees with attribute-level change tracking",
+  "type": "module",
+  "bin": {
+    "roku-diff": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "roku",
+    "scenegraph",
+    "diff",
+    "testing",
+    "automation",
+    "ui-testing"
+  ],
+  "license": "MIT",
+  "author": "Dane Hesseldahl",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danecodes/roku-diff.git"
+  },
+  "dependencies": {
+    "@danecodes/roku-ecp": "^0.5.0",
+    "commander": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0",
+    "vitest": "^4.1.2"
+  }
+}
